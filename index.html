@@ -56,6 +56,20 @@ ul{padding-left:20px}
 footer{text-align:center;font-size:13px;color:#7a8090;padding:20px}
 @media(max-width:560px){.photos{grid-template-columns:1fr}header h1{font-size:23px}}
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-10898946353"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-10898946353');
+document.addEventListener('click', function(e){
+  var a = e.target.closest ? e.target.closest('a[href]') : null;
+  if (a && /booking\.naver\.com|klook\.com/.test(a.href)) {
+    gtag('event', 'conversion', {'send_to': 'AW-10898946353/MRV3CLLN4s4dELHygs0o', 'transport_type': 'beacon'});
+  }
+}, true);
+</script>
 </head>
 <body>
 <header>
